@@ -6,6 +6,11 @@ When instantiating `visual-support-template` into `bi-components-support` (only 
 
 ## 1. Verified Public Identity & Current Boundaries
 
+<p align="left">
+  <img src="../assets/bi-components-icon.png" alt="STAXAM BI Components icon" width="48" height="48" />
+</p>
+
+- **Product Icon (`README.md` header):** Replace the template header's `assets/staxam-mark.svg` with the pre-staged canonical icon `assets/bi-components-icon.png` (`300x300`), while keeping `assets/staxam-mark.svg` on the **Publisher** line for **STAXAM**.
 - **Suite Name:** `STAXAM BI Components`
 - **Relationship to Rankora:** Separate flagship 13-component professional suite. Rankora is an independent free visual and is not one of the 13 components.
 - **Current Public Status (as published on `staxam.com`):**

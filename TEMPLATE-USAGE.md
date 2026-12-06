@@ -19,8 +19,8 @@ Use this GitHub **Template Repository** (`is_template: true`) to bootstrap a pub
    ```
    *(Review everything privately and run `verify-public-safety.ps1` before switching visibility to `--public`.)*
 
-2. **Replace All `{{PLACEHOLDER}}` Tokens:**
-   Search the repository for `{{` and replace every placeholder with verified product data:
+2. **Replace All `{{PLACEHOLDER}}` Tokens & Set the Product Icon:**
+   Update `README.md`'s header `<img src="...">` to point to the visual's canonical product icon (`assets/bi-components-icon.png` is pre-staged for **STAXAM BI Components**, while `assets/staxam-mark.svg` remains for the **STAXAM** publisher mark), and search the repository for `{{` to replace every placeholder with verified product data:
    - `{{PRODUCT_NAME}}` (e.g., `STAXAM BI Components`)
    - `{{PRODUCT_SLUG}}` (e.g., `bi-components`)
    - `{{PRODUCT_TAGLINE}}`

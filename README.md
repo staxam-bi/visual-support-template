@@ -1,6 +1,7 @@
 <p align="left">
+  <!-- Replace src with your product's canonical icon asset (e.g. assets/bi-components-icon.png for STAXAM BI Components) -->
   <a href="{{WEBSITE_PRODUCT_URL}}">
-    <img src="assets/staxam-mark.svg" alt="STAXAM logo" width="44" height="44" />
+    <img src="assets/staxam-mark.svg" alt="{{PRODUCT_NAME}} icon" width="48" height="48" />
   </a>
 </p>
 
@@ -35,7 +36,7 @@ Official public documentation, release notes, known behaviors, issue tracker, an
 | Attribute | Verified Public Status |
 | --- | --- |
 | **Product Name** | {{PRODUCT_NAME}} |
-| **Publisher** | **STAXAM** *(see [Legal Notices](https://staxam.com/notices/) & [Privacy Policy]({{PRIVACY_POLICY_URL}}))* |
+| **Publisher** | <a href="https://staxam.com"><img src="assets/staxam-mark.svg" alt="STAXAM logo" width="16" height="16" /></a> **STAXAM** *(see [Legal Notices](https://staxam.com/notices/) & [Privacy Policy]({{PRIVACY_POLICY_URL}}))* |
 | **Availability / Pricing** | {{PRICING_AND_AVAILABILITY}} |
 | **Latest Version** | {{LATEST_VERSION}} |
 | **Tested Host Baseline** | {{TESTED_HOST_BASELINE}} |
