@@ -15,7 +15,7 @@ Use this GitHub **Template Repository** (`is_template: true`) to bootstrap a pub
 
 1. **Create from Template (Private First):**
    ```powershell
-   gh repo create <ORG>/<product>-support --template <ORG>/visual-support-template --private --description "Public support, documentation, and issue tracker for <PRODUCT_NAME>."
+   gh repo create staxam-bi/<product>-support --template staxam-bi/visual-support-template --private --description "Public support, documentation, and issue tracker for <PRODUCT_NAME>."
    ```
    *(Review everything privately and run `verify-public-safety.ps1` before switching visibility to `--public`.)*
 

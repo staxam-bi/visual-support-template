@@ -1,17 +1,18 @@
-# Known Issues, Limitations & Verification Boundaries — {{PRODUCT_NAME}}
+# Confirmed Behavior, Limitations & Unverified Scope — {{PRODUCT_NAME}}
 
 > **Official Sources:** [Product Page]({{WEBSITE_PRODUCT_URL}}) · [Support Portal]({{WEBSITE_SUPPORT_URL}}) · [النسخة العربية](known-issues.ar.md)
 
----
+## 1. Confirmed Product Behavior (`{{LATEST_VERSION}}`)
 
-## 1. Documented Product Boundaries & Unsupported Features
+- {{CONFIRMED_BEHAVIOR_1}}
+- {{CONFIRMED_BEHAVIOR_2}}
+
+## 2. Documented Limitations & Caveats
 
 - {{LIMITATION_1}}
 - {{LIMITATION_2}}
 
----
-
-## 2. Platform, Accessibility & Certification Verification Status
+## 3. Unverified Platform Acceptance & Pending Scope
 
 | Area | Verified Status |
 | --- | --- |

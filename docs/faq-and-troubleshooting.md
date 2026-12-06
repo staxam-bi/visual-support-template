@@ -31,5 +31,5 @@
 
 ## Still Need Help?
 
-- Open a [Q&A Discussion](../../discussions) *(if enabled)* or [Bug Report](../../issues/new/choose) using **synthetic/invented data only**.
+- Start a thread in [Q&A Discussions](../../discussions/new?category=q-a) or open a [Bug Report](../../issues/new?template=bug-report.yml) using **synthetic/invented data only**.
 - For private or confidential report support, email **`support@staxam.com`**.
