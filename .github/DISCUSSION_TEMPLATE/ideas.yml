@@ -1,0 +1,17 @@
+title: "[Idea]: "
+labels: ["product: {{PRODUCT_SLUG}}", "enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Which Reporting Task Would This Improve?
+      description: Use invented examples; avoid confidential attachments.
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Suggested Behavior
+    validations:
+      required: true

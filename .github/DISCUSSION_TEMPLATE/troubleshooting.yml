@@ -1,0 +1,18 @@
+title: "[Troubleshooting]: "
+labels: ["product: {{PRODUCT_SLUG}}", "question"]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Area & Product Version
+      placeholder: "Formatting / RTL / Data shape ({{LATEST_VERSION}})"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Observed Behavior & Synthetic Example
+      description: Use invented data only. Never attach private PBIX files or secrets.
+    validations:
+      required: true

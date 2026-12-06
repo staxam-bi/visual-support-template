@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Product Documentation & Support
+    url: "{{WEBSITE_SUPPORT_URL}}"
+    about: Review setup guides, troubleshooting, and known limits before opening an issue.
+  - name: Confidential Support or Security Report (support@staxam.com via staxam.com/contact)
+    url: https://staxam.com/contact/
+    about: Never post confidential PBIX files, credentials, tenant IDs, or personal data on GitHub. Email support@staxam.com privately.

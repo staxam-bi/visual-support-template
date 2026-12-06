@@ -1,0 +1,29 @@
+name: Documentation or Translation Issue (EN / AR)
+description: Report an unclear explanation, broken link, or English/Arabic accuracy issue.
+title: "[Docs]: "
+labels: ["product: {{PRODUCT_SLUG}}", "documentation", "triage"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Documentation Language
+      options:
+        - English
+        - Arabic (العربية)
+        - Both English & Arabic
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Document Path or Website URL
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What Needs Correction or Clarification?
+    validations:
+      required: true

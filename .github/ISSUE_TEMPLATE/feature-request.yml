@@ -1,0 +1,27 @@
+name: Feature Request
+description: Propose an improvement or capability based on a reporting task.
+title: "[Feature]: "
+labels: ["product: {{PRODUCT_SLUG}}", "enhancement", "triage"]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Reporting Task & Problem Statement
+      description: Describe the reporting outcome using synthetic/invented examples.
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed Capability or Behavior
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Confidentiality Confirmation
+      options:
+        - label: I confirm this submission uses only synthetic/invented examples and contains NO confidential data or credentials.
+          required: true

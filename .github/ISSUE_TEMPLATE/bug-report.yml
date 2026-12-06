@@ -1,0 +1,87 @@
+name: Bug Report (Reproducible Defect)
+description: Report a reproducible defect using synthetic/invented data only.
+title: "[Bug]: "
+labels: ["product: {{PRODUCT_SLUG}}", "bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue for **{{PRODUCT_NAME}}**.
+        - **Use invented/synthetic data only.**
+        - **Never attach confidential `.pbix` files, credentials, access keys, tenant IDs, or personal/customer data.** For private support, email **`support@staxam.com`**.
+
+  - type: input
+    id: version
+    attributes:
+      label: Product Version
+      description: Enter the exact published product version visible in Power BI.
+      placeholder: "{{LATEST_VERSION}}"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component_or_area
+    attributes:
+      label: Visual / Component (if suite)
+      options:
+        - "{{COMPONENT_OPTION_1}}"
+        - "{{COMPONENT_OPTION_2}}"
+        - "Other / Not applicable"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: host
+    attributes:
+      label: Power BI Host
+      options:
+        - Power BI Desktop
+        - Power BI Service (Browser)
+        - Power BI Mobile
+        - Power BI Embedded
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: host_version
+    attributes:
+      label: Host / Browser Version & OS
+      placeholder: "Power BI Desktop (version) / Browser"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Report Language & Layout Direction
+      options:
+        - English (LTR)
+        - Arabic (RTL)
+        - Follow report locale
+    validations:
+      required: true
+
+  - type: textarea
+    id: fields
+    attributes:
+      label: Bound Fields & Data Shape (Names & Types Only)
+      description: Describe bound field names and data types using generic/invented examples.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce, Expected Result & Observed Result
+      description: Include relevant formatting settings and synthetic steps.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Confidentiality & Synthetic Data Confirmation
+      options:
+        - label: I confirm this report uses only synthetic/invented data and contains NO confidential PBIX files, credentials, tenant IDs, or personal/customer data.
+          required: true
