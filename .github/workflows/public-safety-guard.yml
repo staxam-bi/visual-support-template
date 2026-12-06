@@ -5,6 +5,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -19,15 +20,20 @@ jobs:
       - name: Run generic log-safe publication checks
         shell: python
         run: |
-          import pathlib, re, sys
+          import os, pathlib, re, sys
 
           root = pathlib.Path(".")
+          repo_slug = os.environ.get("GITHUB_REPOSITORY", "")
+          is_template_repo = repo_slug.split("/")[-1] == "visual-support-template"
+          print(f"Safety guard mode: {'template (allow placeholders)' if is_template_repo else 'instantiated product repo (enforce placeholder replacement)'}")
+
           forbidden_exts = {
               ".pbiviz", ".pbix", ".pbip", ".pbit",
               ".env", ".pem", ".key", ".pfx", ".p12",
               ".zip", ".rar", ".7z", ".tar", ".gz",
           }
           forbidden_names = {"LICENSE", "LICENSE.md"}
+          template_only_files = {"TEMPLATE-USAGE.md", "docs/bi-components-adaptation-notes.md"}
 
           # Generic rules only; never print matching line text or candidate secret values to CI logs.
           rules = [
@@ -35,6 +41,8 @@ jobs:
               ("PRIVATE_KEY_HEADER", re.compile(r"-----BEGIN (?:RSA |EC |DSA |OPENSSH |PGP )?PRIVATE KEY-----")),
               ("WORKSTATION_PATH", re.compile(r"(?:[A-Za-z]:\\(?:Users|Claude|Projects|Work)\\|/(?:Users|home)/[A-Za-z0-9._-]+/)")),
           ]
+          if not is_template_repo:
+              rules.append(("UNREPLACED_TEMPLATE_TOKEN", re.compile(r"\{\{[A-Z0-9_]+\}\}")))
 
           findings = []
           for p in sorted(root.rglob("*")):
@@ -46,6 +54,8 @@ jobs:
                   continue
               if p.name in forbidden_names:
                   findings.append(f"DISALLOWED_OSS_LICENSE_FILE at {rel}")
+              if not is_template_repo and rel in template_only_files:
+                  findings.append(f"TEMPLATE_ONLY_FILE_PRESENT at {rel}")
               if rel == ".github/workflows/public-safety-guard.yml":
                   continue
               try:

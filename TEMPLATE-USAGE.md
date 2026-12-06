@@ -44,3 +44,11 @@ Use this GitHub **Template Repository** (`is_template: true`) to bootstrap a pub
      - Enable Issues (with `blank_issues_enabled: false`).
      - Configure the 4 Discussion categories (`Announcements`, `Q&A`, `Troubleshooting & Workarounds`, `Ideas`) and disable `General`/`Polls`/`Show and tell` BEFORE making Discussions live.
    - Update [docs/bi-components-adaptation-notes.md](docs/bi-components-adaptation-notes.md) if instantiating for **STAXAM BI Components**, then delete template-only files (`TEMPLATE-USAGE.md` and `docs/bi-components-adaptation-notes.md`) in the instantiated product repo.
+
+4. **Verify Placeholder Replacement (Template vs Product Mode):**
+   - On `staxam-bi/visual-support-template` itself, `.github/workflows/public-safety-guard.yml` detects the template repository name and allows `{{PLACEHOLDER}}` tokens plus template guide files.
+   - On **every instantiated repository** (anything whose name is not `visual-support-template`), CI automatically enforces `UNREPLACED_TEMPLATE_TOKEN` and fails if `TEMPLATE-USAGE.md` or `docs/bi-components-adaptation-notes.md` are still present.
+   - Before switching a newly instantiated private repository to Public, also run locally:
+     ```powershell
+     powershell -ExecutionPolicy Bypass -File verify-public-safety.ps1 -SingleRepoPath <path-to-instantiated-repo> -Mode product
+     ```
