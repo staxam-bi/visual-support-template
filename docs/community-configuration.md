@@ -9,5 +9,5 @@
 | --- | --- | --- | --- |
 | **Announcements** | Announcement (maintainers only) | No | *(Maintainer posts only)* |
 | **Q&A** | Question / Answer | **Yes** | `.github/DISCUSSION_TEMPLATE/q-a.yml` |
-| **Troubleshooting & Workarounds** | Question / Answer | **Yes** | `.github/DISCUSSION_TEMPLATE/troubleshooting.yml` |
+| **Troubleshooting & Workarounds** | Question / Answer | **Yes** | `.github/DISCUSSION_TEMPLATE/troubleshooting-workarounds.yml` |
 | **Ideas** | Open-ended discussion | No | `.github/DISCUSSION_TEMPLATE/ideas.yml` |
